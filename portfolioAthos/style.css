@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* Reset e Fonte */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0E2773;
+  font-family: 'Inter', sans-serif;
+  color: #E2E8F0; /* Texto claro para alto contraste */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+/* Container Principal com Estilo Card */
+.portfolio-container {
+  background-color: #153388;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 2.5rem;
+  max-width: 700px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Cores e Títulos */
+.text-gold {
+  color: #F1C40F;
+  margin-bottom: 0.5rem;
+}
+
+.text-aura-green {
+  color: #A3E635; /* Verde mais claro e legível */
+  line-height: 1.6;
+}
+
+/* Estilo da Foto de Perfil */
+.profile-figure {
+  margin: 1rem 0;
+}
+
+.profile-figure img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #3DC9D9;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.profile-figure figcaption {
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+/* Listas e Links com Estilo de Botão */
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.site-links {
+  flex-direction: row;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav a, 
+footer a {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #3DC9D9;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  border: 1px solid rgba(61, 201, 217, 0.3);
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+}
+
+nav a:hover, 
+footer a:hover {
+  background-color: #3DC9D9;
+  color: #0E2773;
+  transform: translateY(-2px);
+}
