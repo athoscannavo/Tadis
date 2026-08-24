@@ -1,12 +1,20 @@
-1. Qual é a ferramenta utilizada para construir um site atualmente?
-    Atualmente, utiliza-se uma combinação de três tecnologias para a
-    construção de sites online: HTML, CSS e JavaScript.
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
+1. Qual é a diferença entre o HTML e o CSS?
+O HTML é usado para criar a estrutura e o conteúdo do site (como textos, botões e imagens), enquanto o CSS cuida da aparência (como cores, fontes e alinhamentos).
+2. O que são as chamadas "tags" no HTML?
+São códigos usados para avisar o navegador sobre o tipo de conteúdo na tela. Por exemplo, a tag `<p>` avisa que o texto a seguir é um parágrafo.
+3. Como ligar o arquivo de estilo CSS na página HTML?
+Usa-se a tag `<link>` dentro da área `<head>` do HTML para indicar ao navegador qual arquivo CSS ele deve carregar.
+4. Qual é a diferença entre usar uma `class` e um `id` no CSS?
+A `class` serve para aplicar o mesmo estilo em vários elementos ao mesmo tempo, enquanto o `id` deve ser usado para identificar apenas um elemento único na página.
+5. O que é o "Box Model" (Modelo de Caixa) no CSS?
+É a ideia de que todo elemento no site é uma caixa invisível formada por quatro partes: conteúdo, espaçamento interno (`padding`), borda (`border`) e margem externa (`margin`).
+6. Qual é a diferença entre elementos `block` e `inline`?
+Elementos em bloco (`block`) ocupam a largura inteira da tela e pulam linha automaticamente. Elementos em linha (`inline`) ficam um ao lado do outro, no meio do texto.
+7. Para que serve o Flexbox no CSS?
+É uma ferramenta do CSS usada para alinhar, centralizar e organizar elementos na tela de forma rápida e organizada.
+8. Como adicionar uma imagem em uma página web?
+Utiliza-se a tag `<img>` informando o caminho do arquivo no atributo `src` e um texto explicativo da foto no atributo `alt`.
+9. Como transformar um texto em um link clicável?
+Coloca-se o texto desejado dentro da tag `<a>` e indica-se o endereço para onde o usuário deve ir no atributo `href`.
+10. O que é um site responsivo e por que ele é importante?
+É um site desenvolvido para se adaptar automaticamente ao tamanho de qualquer tela, garantindo que o visual fique bom tanto no celular quanto no computador.

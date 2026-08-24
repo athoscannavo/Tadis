@@ -8,9 +8,12 @@
 }
 
 body {
-  background-color: #0E2773;
+  /* Escurecido: de azul-noite profundo (#020817) até azul-cobalto e ciano escuro */
+  background: linear-gradient(-45deg, #020817, #07153B, #0E2773, #023146);
+  background-size: 300% 300%;
+  animation: gradientAnimation 8s ease infinite;
   font-family: 'Inter', sans-serif;
-  color: #E2E8F0; /* Texto claro para alto contraste */
+  color: #E2E8F0;
   min-height: 100vh;
   display: flex;
   justify-content: center;
@@ -18,16 +21,24 @@ body {
   padding: 2rem 1rem;
 }
 
-/* Container Principal com Estilo Card */
+/* Animação do Gradiente */
+@keyframes gradientAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Container Principal com Estilo Card (Efeito Glassmorphism) */
 .portfolio-container {
-  background-color: #153388;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: rgba(14, 39, 115, 0.75); /* Fundo azul com transparência ajustada */
+  backdrop-filter: blur(16px); /* Blur aumentado para destacar do fundo */
+  border: 1px solid rgba(61, 201, 217, 0.25);
   border-radius: 16px;
   padding: 2.5rem;
   max-width: 700px;
   width: 100%;
   text-align: center;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
   display: flex;
   flex-direction: column;
   gap: 2rem;
@@ -40,7 +51,7 @@ body {
 }
 
 .text-aura-green {
-  color: #A3E635; /* Verde mais claro e legível */
+  color: #A3E635;
   line-height: 1.6;
 }
 
